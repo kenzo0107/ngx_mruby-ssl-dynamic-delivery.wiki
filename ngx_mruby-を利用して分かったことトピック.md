@@ -8,3 +8,5 @@
   - `Nginx.errlogger Nginx::LOG_INFO, "foo"`
   - ssl_handler 内では `Nginx::SSL.errlogger Nginx::LOG_NOTICE, "foo"`
 * [通常の ruby の gem](rubygems.org) は利用できない。
+* mruby ファイルで外部ファイルの呼び出しはできない
+  - データの受け渡しは Userdata を利用する
