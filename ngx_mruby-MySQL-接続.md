@@ -10,8 +10,6 @@ if mysql != nil then
 end
 ```
 
-* mysql.rb
-
 ```
 mysql.execute('select * from certs') do |row, fields|
     puts fields # ["id", "domain", "ssl_crt_key", "crt", ...]
