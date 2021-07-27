@@ -7,7 +7,8 @@
 * デバッグ等で出力したい場合は logger を使おう！
   - `Nginx.errlogger Nginx::LOG_INFO, "foo"`
   - ssl_handler 内では `Nginx::SSL.errlogger Nginx::LOG_NOTICE, "foo"`
-* [通常の ruby の gem](rubygems.org) は利用できない。
+* [rubygems.org](rubygems.org) の gem は利用できない。
+  - [mruby/mgem-list](https://github.com/mruby/mgem-list) の gem が利用する。
 * mruby ファイルで外部ファイルの呼び出しはできない
   - データの受け渡しは Userdata を利用する
   - テストファイルも分離できない
